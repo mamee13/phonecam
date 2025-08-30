@@ -1,0 +1,23 @@
+﻿<!doctype html>
+<html>
+  <head>
+    <meta charset='utf-8' />
+    <title>PhoneCam PC Preview</title>
+    <style>
+      body { font-family: Arial, sans-serif; background: #111; color: #eee; margin: 0; display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh;}
+      video { width: 80%; border: 2px solid #444; background: black; }
+      .status { margin-top:12px; color:#9af; }
+    </style>
+  </head>
+  <body>
+    <h2>PhoneCam — PC Preview</h2>
+    <video id='preview' autoplay playsinline></video>
+    <div class='status' id='status'>Not connected</div>
+
+    <script>
+      // This page will be used either by Electron window capture or OBS Browser source.
+      // The real WebRTC receiver will attach remote track to #preview.
+      document.getElementById('status').innerText = 'Ready (placeholder). Implement WebRTC receiver in renderer later.'
+    </script>
+  </body>
+</html>
